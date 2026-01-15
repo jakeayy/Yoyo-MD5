@@ -1,0 +1,39 @@
+{
+  "name": "yoyo-md5",
+  "version": "2.19.0",
+  "title": "Yoyo MD5",
+  "description": "Yoyo MD5 implementation. Compatible with server-side environments like Node.js, module loaders like RequireJS, Browserify or webpack and all web browsers.",
+  "types": "yoyo-md5.d.ts",
+  "keywords": [
+    "javascript",
+    "md5",
+    "yoyo",
+    "gamemaker"
+  ],
+  "homepage": "https://github.com/jakeayy/Yoyo-MD5",
+  "author": "jakeayy",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/jakeayy/Yoyo-MD5"
+  },
+  "license": "MIT",
+  "scripts": {
+    "serve": "bunx --bun http-server -c-1",
+    "build": "bun build js/md5.js --minify --target=browser --format=esm --sourcemap=linked --outdir=js --entry-naming [name].min.[ext]"
+  },
+  "engines": {
+    "bun": "^1.2.2"
+  },
+  "files": [
+    "js/*.js",
+    "js/*.js.map"
+  ],
+  "main": "js/md5.js",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "http-server": "^14.1.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
